@@ -1,9 +1,9 @@
 
-# Playwright Automation Screening Task
+# Playwright Test Automation
 
 ## Project Overview
 
-This project was developed as part of a QA automation screening assessment using Playwright and TypeScript.
+This project demonstrates web application test automation using Playwright and TypeScript.
 
 It contains 10 automated test cases covering the Playwright documentation website and the TodoMVC application. The project uses the Page Object Model, reusable methods, data-driven test data and GitHub Actions for automated test execution.
 
